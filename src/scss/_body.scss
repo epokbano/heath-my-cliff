@@ -1,0 +1,80 @@
+@use './_variables' as vars;
+
+html, body {
+  height: 100%;
+}
+
+body {
+  font-family: vars.$font-stack;
+  font-size: 16px;
+  color: vars.$color2;
+  /* gradient background (falls back to image if you prefer) */
+  background: linear-gradient(180deg, vars.$bg-1 0%, vars.$bg-2 100%);
+  background-attachment: fixed;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  margin: 0;
+  min-height: 100%;
+  line-height: 1.45;
+  background: url('../img/wutheringniggas.png') center/cover no-repeat fixed;
+  /* optional image background (uncomment and set correct path if you want) */
+  /* background: url('../img/bg.jpg') center/cover no-repeat fixed; */
+}
+
+.page-container {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.hero-card {
+  background: rgba(255,255,255,0.72);
+  border-radius: 12px;
+  box-shadow: 0 6px 24px rgba(12, 18, 34, 0.06);
+  padding: 2rem;
+  display: inline-block;
+  text-align: center;
+}
+
+.h-intro {
+  margin: 0.5rem 0 0;
+  color: vars.$color2;
+}
+
+.h-sub {
+  margin: 0;
+  color: vars.$muted;
+  font-size: 0.95rem;
+}
+
+.responsive-photo {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+.center-vert {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 10vw);
+}
+
+.btn {
+  display: inline-block;
+  padding: .6rem 1rem;
+  border-radius: .4rem;
+  text-decoration: none;
+  color: #fff;
+  background: vars.$color2;
+  transition: background .15s ease, transform .06s ease;
+}
+
+.btn--primary {
+  background: vars.$color1;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}

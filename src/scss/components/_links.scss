@@ -1,0 +1,41 @@
+@use '../core' as *;
+
+
+
+.home__actions a,
+.links-page a,
+.btn {
+  display: inline-block;
+  padding: .6rem 1rem;
+  border-radius: .4rem;
+  text-decoration: none;
+  color: #fff;
+  background: #111;
+  transition: background .15s ease, transform .06s ease;
+}
+
+.home__actions a:hover,
+.links-page a:hover,
+.btn:hover {
+  background: #222;
+  transform: translateY(-1px);
+}
+
+/* If you want an outline variant */
+.btn--outline {
+  background: transparent;
+  color: $color1;
+  border: 1px solid rgba(0,0,0,.08);
+}
+
+/* small utility for the links page wrapper */
+.links-page {
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  &__inner {
+    text-align: center;
+  }
+}

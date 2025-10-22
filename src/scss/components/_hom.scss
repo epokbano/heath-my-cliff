@@ -1,0 +1,51 @@
+@use '../core' as *;
+
+.home {
+  &__hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4rem 1rem;
+  }
+
+  &__inner {
+    max-width: 720px;
+    text-align: center;
+  }
+
+  &__photo {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto 1rem;
+  }
+
+  &__title {
+    font-size: 2rem;
+    margin: .25rem 0;
+    line-height: 1.1;
+    cursor: text;
+  }
+
+  &__subtitle {
+    margin: 0;
+    color: $muted #666;
+    cursor: text;
+  }
+
+  &__actions {
+    margin-top: 1.25rem;
+    display: flex;
+    gap: .75rem;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  &__summary {
+    padding: 2rem 1rem;
+    max-width: 720px;
+    margin: 0 auto;
+  }
+}

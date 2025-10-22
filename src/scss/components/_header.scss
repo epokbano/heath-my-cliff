@@ -1,0 +1,39 @@
+@use '../core' as *;
+
+
+header {
+    
+    position: fixed;
+
+    background-color: $color1;
+    color: $color1;
+    height: 10vw;
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+
+    
+    padding: 0 1.25rem;
+    justify-content: center; 
+}
+
+
+
+.nav-wrap { z-index: 9999; }
+.menu-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 38px;
+  min-height: 38px;
+  color: $color4 !important;
+  background: rgba(255,255,255,0.06) !important;
+  border-radius: .375rem;
+  border: 1px solid rgba(255,255,255,0.06);
+}
+
+.menu-btn:focus {
+  outline: 2px solid rgba($color4, .16);
+  outline-offset: 2px;
+}
